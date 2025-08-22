@@ -1,0 +1,1 @@
+T'CHIN Site Web\n\n1. Uploadez ce projet sur GitHub.\n2. Connectez GitHub à Vercel.\n3. Déployez et récupérez votre lien public.\nPage admin : /admin (mot de passe: tchin2025).
